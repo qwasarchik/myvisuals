@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "myvisuals",
+  "version": "${version}",
+  "name": "MyVisuals",
+  "description": "Client-side PvP visuals and HUD",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.myvisuals.MyVisualsClient"] },
+  "mixins": ["myvisuals.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
